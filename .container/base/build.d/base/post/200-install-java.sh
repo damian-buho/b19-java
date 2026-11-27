@@ -14,6 +14,7 @@
     tar --directory "${B19_PREFIX}"                                                   \
         --extract                                                                     \
         --file "${B19_TEMP_PATH}/${M6E_UPSTREAM__FILE}"                               \
+        --no-same-owner                                                               \
         --strip-components 1                                                          \
         --use-compress-program pigz
 

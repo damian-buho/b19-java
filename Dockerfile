@@ -45,7 +45,7 @@ USER 0
 WORKDIR ${B19_HOME}
 
 # Copy dependencies, entrypoint, healthcheck and build scripts
-COPY --chown=${B19_UID}:${B19_GID} .container/base/ /
+COPY .container/base/ /
 
 # Build Stage 1 (root)
 
@@ -59,7 +59,10 @@ RUN --mount=type=bind,from=fetch,source=.,target=/fetch                         
 # hadolint ignore=DL3066 # B19_UID comes from the root
 USER ${B19_UID}
 
-COPY --chown=${B19_UID}:${B19_GID} .container/user/ /
+COPY --chown=${B19_UID}:${B19_GID} .container/user/app/          /app/
+COPY .container/user/command.d/    /command.d/
+COPY .container/user/entrypoint.d/ /entrypoint.d/
+COPY --chown=${B19_UID}:${B19_GID} .container/user/test.d/       /test.d/
 
 ARG M6E_VERSION
 RUN --mount=type=bind,from=fetch,source=.,target=/fetch                                             \
