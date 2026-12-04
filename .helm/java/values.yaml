@@ -13,7 +13,7 @@ projectfile:
     # primary ref of org.projectfile.sinks
     repository: docker.io/damianbuho/b19-java
     # identity.version
-    tag: 0.8.9-oracle-27
+    tag: 0.9.0-oracle-27
     digest: ""
   # implicit unit
   shape: singleton
