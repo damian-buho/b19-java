@@ -10,8 +10,8 @@ apiVersion: v2
 name: java
 description: Community-maintained distribution of Java based on B19/Ubuntu
 type: application
-version: 0.9.0
-appVersion: 0.9.0
+version: 0.9.1
+appVersion: 0.9.1
 kubeVersion: '>=1.30.0-0'
 sources:
   - https://github.com/damian-buho/b19-java
@@ -30,5 +30,5 @@ dependencies:
 annotations:
   artifacthub.io/images: |
     - name: java
-      image: docker.io/damianbuho/b19-java:0.9.0-oracle-27
+      image: docker.io/damianbuho/b19-java:0.9.1-oracle-27
   artifacthub.io/license: MIT
