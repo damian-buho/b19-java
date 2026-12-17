@@ -32,5 +32,5 @@ keywords:
   - openjdk
   - temurin
   - jmx
-version: 0.9.1
-date-released: "2026-12-05"
+version: 0.9.2
+date-released: "2026-12-17"
